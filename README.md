@@ -5,6 +5,8 @@ Keine Cloud‑Dienste, keine externen Abhängigkeiten — alle Daten bleiben lok
 
 Das Setup kombiniert einen lokalen LLM‑Server, ein Web‑Dashboard und eine OpenAI‑kompatible API, sodass sich KI‑Modelle wie in der Cloud nutzen lassen, aber komplett lokal betrieben werden.
 
+Das Schwesterprojekt [openclaw-local](https://github.com/wlanboy/openclaw-local) baut dasselbe Setup mit OpenClaw statt Hermes auf. Dort stellt ein einziger Gateway-Container Dashboard und API auf Port `18789` bereit. Hermes Local nutzt das Image `nousresearch/hermes-agent`, trennt Dashboard (`9119`) und OpenAI-kompatible API (`8642`) und bringt eine Agenten-Persona (`config/SOUL.md`) sowie Skripte zur Auswahl der Hermes- und Ollama-Releases mit.
+
 ## Überblick
 
 | Komponente | Beschreibung | Port |
